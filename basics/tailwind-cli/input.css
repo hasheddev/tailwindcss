@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* use base to override default styles to plain html */
+@layer base {
+    a {
+        @apply text-green-500;
+    }
+}
+
+/* use components for class based styles tooverride */
+@layer components {
+    .menu-button {
+        @apply text-white bg-blue-500;
+    }
+}
+
+/* use utilities for small single-purpose classes that should take precedence over other styles */

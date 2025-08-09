@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind Css Masterclass</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+     <style>
+        body {
+            padding: 5rem;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="text-3xl font-bold">1. Container and spacing</h1>
+    <h3>Margin</h1>
+    <div class="m-4 bg-yellow-100">Margin all around</div>
+    <div class="my-4 bg-yellow-100">Margin Top and buttom</div>
+    <div class="mx-4 bg-yellow-200">Margin Sides left right</div>
+    <div class="mt-6 bg-yellow-100">Margin Top </div>
+    <div class="mr-5 bg-yellow-100">Margin right</div>
+    <div class="ml-6 bg-yellow-100">Margin left</div>
+    <div class="mb-6 bg-yellow-100">Margin buttom</div>
+    <p>After buttom</p>
+
+    <h1 class="text-xl font-bold">2. Arbitrary spacing</h1>
+    <div class="m-[100px] bg-slate-700">Margin all around</div>
+    <div class="my-[50px] bg-yellow-100">Margin Top and buttom</div>
+    <div class="mx-[30px] bg-yellow-200">Margin Sides left right</div>
+
+    <h1 class="text-xl font-bold">3. Padding</h1>
+    <div class="p-4 bg-lime-300"> All around</div>
+    <div class="py-4 bg-gray-300">Top and buttom</div>
+    <div class="px-4 bg-blue-300">Sides left right</div>
+    <div class="pt-6 bg-red-300">Top </div>
+    <div class="pr-5 bg-yellow-300">right</div>
+    <div class="pl-6 bg-pink-300">left</div>
+    <div class="pb-[50px] bg-yellow-300">buttom</div>
+
+    <h1 class="text-xl font-bold">4. Space x axis</h1>
+    <div class="flex space-x-7">
+         <div class="p-3 bg-gray-300">01</div>
+        <div class="p-3 bg-gray-300">02</div>
+        <div class="p-3 bg-gray-300">-3</div>
+    </div>
+
+    <h1 class="text-xl font-bold">4. Space x</h1>
+    <div class="flex flex-col space-y-7">
+        <div class="p-3 bg-gray-300">01</div>
+        <div class="p-3 bg-gray-300">02</div>
+        <div class="p-3 bg-gray-300">-3</div>
+    </div>
+</body>
+</html>
